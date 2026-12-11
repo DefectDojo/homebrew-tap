@@ -1,28 +1,28 @@
-# Generated from the v0.7.0 release's checksums.txt.
+# Generated from the v0.7.1 release's checksums.txt.
 class Earlylight < Formula
   desc "Detect emerging vulnerabilities in hosts, container images and repositories"
   homepage "https://github.com/DefectDojo/earlylight"
-  version "0.7.0"
+  version "0.7.1"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.0/earlylight_v0.7.0_darwin_arm64"
-      sha256 "e28e4f07a2953f8ee383ebf1858e045cf3de0f57dfb3096e58729c027fea6c5c"
+      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.1/earlylight_v0.7.1_darwin_arm64"
+      sha256 "6540273f4d1241c2fa29215640e0caeed3eaa47170a9c61d266cc036f1f393d3"
     end
     on_intel do
-      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.0/earlylight_v0.7.0_darwin_amd64"
-      sha256 "c279b0dac47301d31e53ac48bebdaeb8bfcb4cedb79e2b6db829b6081d3cfee9"
+      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.1/earlylight_v0.7.1_darwin_amd64"
+      sha256 "d04a5bfe25b5912fb9c1b57e58a6a587e55683cc8364204d4b993ac600873fbb"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.0/earlylight_v0.7.0_linux_arm64"
-      sha256 "742cba0ae0c603725ec430370f7b0916eebcc1a7721490548f1fb78dde890dbe"
+      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.1/earlylight_v0.7.1_linux_arm64"
+      sha256 "d66a1b123d457b625ce84ed166739d34856a13578adb139bd84440ca3750bcc9"
     end
     on_intel do
-      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.0/earlylight_v0.7.0_linux_amd64"
-      sha256 "724fcd8c925e67815063fd607999716d1781882f93e77af6c84817e4675f392f"
+      url "https://github.com/DefectDojo/earlylight/releases/download/v0.7.1/earlylight_v0.7.1_linux_amd64"
+      sha256 "be0a35f5b6877ca00ad63949ed2a5fc2e847c8f2751f5e13a0bb96fb6810b7dc"
     end
   end
 
